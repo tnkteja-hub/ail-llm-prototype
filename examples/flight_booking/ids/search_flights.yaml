@@ -1,0 +1,19 @@
+name: search_flights
+input_schema:
+  type: object
+  properties:
+    source:
+      type: string
+    destination:
+      type: string
+    date:
+      type: string
+      format: date
+  required: [source, destination, date]
+output_schema:
+  type: object
+  properties:
+    flights:
+      type: array
+      items:
+        type: object
